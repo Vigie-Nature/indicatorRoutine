@@ -5,6 +5,7 @@
 #' step of the workflow.
 #' 
 #' @author Mathilde Vimont \email{mathilde.vimont@gmail.com}
+#' maintained by Ferdinand Pettit \email{ferdinand.petit@mnhn.fr}
 #' 
 #' @date 2022/11/09
 

@@ -97,7 +97,7 @@ fillAbsence <- function(data, interestVar, speciesList, method){
     # Attribute 0 count information ----
     dataRes[,interestVar[1]] = 0
     if(length(interestVar) == 2){
-      dataToAdd[,interestVar[2]] = 10
+      dataRes[,interestVar[2]] = 10
     }
     
     # Find which IDs / species already has abundance information ----

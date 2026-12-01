@@ -22,6 +22,7 @@ if(makeGroupPlot){
   plotAllSpecies <- is.null(groupComp)
   if(plotAllSpecies) {
     groupComp <- list(c(speciesList))
+    groupNames = "Toutes espèces"
   }
   # Reservoirs of names and colors for groups
   allNames = c("A", "B", "C", "D", "E", "F", "G")
@@ -165,7 +166,7 @@ if(makeGroupPlot){
                                                        referenceMethod = referenceMethod)
     
     # Plot group trends
-    plotGroupTrends(groupLongTermTrend, groupYearlyVariations, data, groupComp, groupCols = "red", distribution, repo, fileName = "groupTrendPlot")
+    plotGroupTrends(groupLongTermTrend, groupYearlyVariations, data, groupComp, groupCols = c("red"), distribution, repo, fileName = "groupTrendPlot")
     
   }
   
