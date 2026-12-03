@@ -39,7 +39,6 @@ Imports:
     parallel,
     renv,
     rmarkdown,
-    Rmpi,
     sf,
     stats,
     stringr,
@@ -47,3 +46,4 @@ Imports:
 Config/testthat/edition: 3
 VignetteBuilder: knitr
 Depends: 
+    foreach
