@@ -10,7 +10,7 @@ Authors@R: c(
            comment = c(ORCID = "{{orcid}}")),    
     person(given   = "Ferdinand",
            family  = "Petit",
-           role    = c("cre", "cph"),
+           role    = c("cre"),
            email   = "ferdinand.petit@mnhn.fr",
            ),
            )
@@ -26,7 +26,6 @@ Imports:
     cowplot,
     data.table,
     devtools,
-    doMPI,
     doParallel,
     dplyr,
     gamm4,
