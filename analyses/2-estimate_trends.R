@@ -77,7 +77,7 @@ if (!parallelizeSpecies) {
 
   # library(parallelPackage, character.only = T) # load correct library
   # cl <- start_cluster(as.numeric(nbCores), parallelPackage) # spawn a cluster and register it
-  cl <- parallel::makeCluster(nbcores)
+  cl <- parallel::makeCluster(nbCores)
   doParallel::registerDoParallel(cl)
 
   split_data <- sapply(

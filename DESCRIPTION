@@ -35,6 +35,7 @@ Imports:
     kableExtra,
     knitr,
     MASS,
+    maps,
     mgcv,
     parallel,
     renv,

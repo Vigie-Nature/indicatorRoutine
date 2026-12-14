@@ -7,3 +7,5 @@
 ^outputs$
 ^doc$
 ^Meta$
+^LICENSE\.md$
+^\.rdepsignore$
