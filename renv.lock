@@ -2834,7 +2834,7 @@
     },
     "kableExtra": {
       "Package": "kableExtra",
-      "Version": "1.4.1",
+      "Version": "1.4.0",
       "Source": "Repository",
       "Type": "Package",
       "Title": "Construct Complex Table with 'kable' and Pipe Syntax",
