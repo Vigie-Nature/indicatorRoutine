@@ -11,9 +11,9 @@
 export OMP_NUM_THREADS=${SLURM_CPUS_PER_TASK}
 export RENV_CONFIG_SANDBOX_ENABLED=FALSE
 
-module load R/4.4.1
+module load R/4.6.1
 
-R --no-save -f /scratch/petitf/testv3/make.R
+R --no-save -f /scratch/petitf/indicatorRoutine/make.R
 #mpirun -np 24 /bin/bash $(which R) CMD BATCH --no-save make.R
 # mpirun /bin/bash $(which R) CMD BATCH --no-save make.R
 

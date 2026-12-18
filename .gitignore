@@ -16,6 +16,7 @@ dev/
 speciesName.csv
 R/Rscripts/setupGammPlotOld.R
 indicatorRoutine.Rproj
+.rdepsignore
 
 *.aux
 *.log
